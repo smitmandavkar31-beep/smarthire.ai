@@ -1,3 +1,4 @@
+import "../polyfill.js";
 import mongoose from "mongoose";
 import dotenv from "dotenv";
 import Users from "../models/userModel.js";
